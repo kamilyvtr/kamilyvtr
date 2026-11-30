@@ -1,8 +1,6 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300" alt="Garota programando" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=E0E0E0&center=true&vCenter=true&width=600&height=70&lines=%E2%8B%86.%CB%9A+%E2%98%BE+Kamily+Vit%C3%B3ria+%E2%AD%92.%CB%9A;Desenvolvedora+Web+%26+Mobile;Kamily+Vit%C3%B3ria+Dev+%F0%9F%92%BB" alt="Kamily Vitória Dev" />
 </div>
-
-<h1 align="center">⋆.˚ ☾ Kamily Vitória ⭒.˚</h1>
 
 <p align="center">
   Estudante de Análise e Desenvolvimento de Sistemas (ADS)<br>
@@ -21,7 +19,7 @@
 
 ### Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e apaixonada por tecnologia. adoro descobrir novas ferramentas e resolver problemas. Ultimamente, tenho me aprofundado cada vez mais no universo da **automação** e da **inteligência artificial**, buscando sempre formas mais inteligentes de otimizar processos.
+Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) e apaixonada por tecnologia. Adoro descobrir novas ferramentas e resolver problemas. Ultimamente, tenho me aprofundado cada vez mais no universo da **automação** e da **inteligência artificial**, buscando sempre formas mais inteligentes de otimizar processos.
 
 ---
 
